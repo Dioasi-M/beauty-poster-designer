@@ -1,0 +1,7 @@
+interface:
+  display_name: "美业海报设计"
+  short_description: "基于背景图与简单文案，赋能优化并生成高端美业招商/套餐海报"
+  default_prompt: "使用 $beauty-poster-designer 帮我完成……"
+
+policy:
+  allow_implicit_invocation: true
