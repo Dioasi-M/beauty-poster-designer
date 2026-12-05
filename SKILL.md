@@ -66,4 +66,5 @@ description: 基于用户提供的背景图与简单素材（品牌名、价格�
 - `references/swiss-style.md` — 瑞士风格排版理念：网格系统、对齐层级、间距留白与出图自检清单
 - `references/prompt-parameters.md` — 生图工具选择、尺寸、提示词组织与文字校对流程
 - `references/compliance.md` — 美业/医美广告合规红线与免责口径
+- `references/user-constraints.md` — 用户锁定的强制约束：尺寸、卡片平面纪律、素材复刻审核、文字、色彩与内容层级、多版规则
 - `assets/reference-posters/` — 参考样例图，做新海报前先挑同类目样例对照结构
