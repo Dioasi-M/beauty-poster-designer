@@ -40,6 +40,26 @@ beauty-poster-designer/
 - 直接把完整的 `beauty-poster-designer` 文件夹（含 `assets/reference-posters/` 全部图片）压缩成 zip 发给同事；
 - 同事解压后按方式一第 2 步放入 `.user_skills/` 目录即可。
 
+### 方式三：让 AI 自动部署（推荐给不懂 Git 的同事）
+
+把下面这段话直接发给对方客户端里的 AI，它会自己完成下载、放置与校验：
+
+```
+请帮我安装一个本地技能（skill），仓库地址：
+https://github.com/Dioasi-M/beauty-poster-designer
+
+要求：
+1. 把仓库完整下载（git clone 或下载 ZIP 解压均可，assets/reference-posters 里的 27 张参考图必须齐全，不能漏图）；
+2. 将整个 beauty-poster-designer 文件夹放到当前客户端的用户技能目录 .user_skills/ 下，
+   最终路径需为 .user_skills/beauty-poster-designer/SKILL.md；
+   - Windows：C:\Users\<用户名>\.doubao\agent_mode\workspace\.user_skills\
+   - macOS / Linux：~/.doubao/agent_mode/workspace/.user_skills/
+3. 核对 SKILL.md、agents/、references/、assets/ 四个部分都在；
+4. 安装完成后告诉我技能是否已被识别，以及调用方式。
+```
+
+> AI 部署前提：对方客户端开放了本地文件写入与目录访问权限；若客户端没有 Git，可让 AI 改用仓库页面的 "Download ZIP" 解压。
+
 ## 触发使用
 
 部署后在对话中直接描述需求，例如：
